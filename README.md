@@ -8,10 +8,9 @@ tooling to help detecting mismatched dependencies.
 [![Load Status](https://github.com/ba-st/Ecosystem/actions/workflows/loading.yml/badge.svg)](https://github.com/ba-st/Ecosystem/actions/workflows/loading.yml)
 [![Markdown Lint](https://github.com/ba-st/Ecosystem/actions/workflows/markdown-lint.yml/badge.svg)](https://github.com/ba-st/Ecosystem/actions/workflows/markdown-lint.yml)
 
-[![Pharo 10](https://img.shields.io/badge/Pharo-10-informational)](https://pharo.org)
-[![Pharo 11](https://img.shields.io/badge/Pharo-11-informational)](https://pharo.org)
 [![Pharo 12](https://img.shields.io/badge/Pharo-12-informational)](https://pharo.org)
 [![Pharo 13](https://img.shields.io/badge/Pharo-13-informational)](https://pharo.org)
+[![Pharo 14](https://img.shields.io/badge/Pharo-14-informational)](https://pharo.org)
 
 ## License
 
@@ -22,28 +21,28 @@ tooling to help detecting mismatched dependencies.
 
 | Project                                                         | Version |
 | --------------------------------------------------------------- | ------- |
-| [Aconcagua](https://github.com/ba-st/Aconcagua)                 | v11     |
-| [Ansible](https://github.com/ba-st/Ansible)                     | v4      |
-| [Bell](https://github.com/ba-st/Bell)                           | v4      |
-| [Buoy](https://github.com/ba-st/Buoy)                           | v8      |
-| [Boardwalk](https://github.com/ba-st/Boardwalk)                 | v8      |
-| [Cannon](https://github.com/ba-st/Cannon)                       | v2      |
-| [Chalten](https://github.com/ba-st/Chalten)                     | v11     |
-| [Hyperspace](https://github.com/ba-st/Hyperspace)               | v7      |
-| [Launchpad](https://github.com/ba-st/Launchpad)                 | v7      |
-| [Kepler](https://github.com/ba-st/Kepler)                       | v8      |
-| [Mole](https://github.com/ba-st/Mole)                           | v4      |
-| [RenoirSt](https://github.com/ba-st/RenoirSt)                   | v9      |
-| [Sagan](https://github.com/ba-st/Sagan)                         | v11     |
-| [Stardust](https://github.com/ba-st/Stardust)                   | v2      |
-| [Stargate](https://github.com/ba-st/Stargate)                   | v11     |
-| [Stargate Consul](https://github.com/ba-st/Stargate-Consul)     | v7      |
-| [Superluminal](https://github.com/ba-st/Superluminal)           | v7      |
-| [Willow](https://github.com/ba-st/Willow)                       | v16     |
-| [Willow Auth0](https://github.com/ba-st/Willow-Auth0)           | v4      |
-| [Willow Bootstrap](https://github.com/ba-st/Willow-Bootstrap)   | v15     |
-| [Willow JQueryUI](https://github.com/ba-st/Willow-JQueryUI)     | v14     |
-| [Willow Mixpanel](https://github.com/ba-st/Willow-Mixpanel)     | v7      |
+| [Aconcagua](https://github.com/ba-st/Aconcagua)                 | v12     |
+| [Ansible](https://github.com/ba-st/Ansible)                     | v6      |
+| [Bell](https://github.com/ba-st/Bell)                           | v5      |
+| [Buoy](https://github.com/ba-st/Buoy)                           | v9      |
+| [Boardwalk](https://github.com/ba-st/Boardwalk)                 | v9      |
+| [Cannon](https://github.com/ba-st/Cannon)                       | v3      |
+| [Chalten](https://github.com/ba-st/Chalten)                     | v12     |
+| [Hyperspace](https://github.com/ba-st/Hyperspace)               | v9      |
+| [Launchpad](https://github.com/ba-st/Launchpad)                 | v9      |
+| [Kepler](https://github.com/ba-st/Kepler)                       | v9      |
+| [Mole](https://github.com/ba-st/Mole)                           | v5      |
+| [RenoirSt](https://github.com/ba-st/RenoirSt)                   | v10     |
+| [Sagan](https://github.com/ba-st/Sagan)                         | v13     |
+| [Stardust](https://github.com/ba-st/Stardust)                   | v3      |
+| [Stargate](https://github.com/ba-st/Stargate)                   | v13     |
+| [Stargate Consul](https://github.com/ba-st/Stargate-Consul)     | v9      |
+| [Superluminal](https://github.com/ba-st/Superluminal)           | v10     |
+| [Willow](https://github.com/ba-st/Willow)                       | v17     |
+| [Willow Auth0](https://github.com/ba-st/Willow-Auth0)           | v6      |
+| [Willow Bootstrap](https://github.com/ba-st/Willow-Bootstrap)   | v16     |
+| [Willow JQueryUI](https://github.com/ba-st/Willow-JQueryUI)     | v15     |
+| [Willow Mixpanel](https://github.com/ba-st/Willow-Mixpanel)     | v8      |
 | [Willow SemanticUI](https://github.com/ba-st/Willow-SemanticUI) | RC      |
 | [Willow Playground](https://github.com/ba-st/Willow-Playground) | RC      |
-| [Willow SpinKit](https://github.com/ba-st/Willow-SpinKit)       | v11      |
+| [Willow SpinKit](https://github.com/ba-st/Willow-SpinKit)       | v12     |
